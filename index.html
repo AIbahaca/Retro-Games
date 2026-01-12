@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RetroGames</title>
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Orbitron:wght@400;500;700;900&family=Roboto+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="shortcut icon" href="#" type="image/x-icon">
+</head>
+<body>
+    <!-- Header con diseño lateral para desktop -->
+    <header class="header" id="header">
+        <div class="header__container">
+            <!-- Logo y navegación principal -->
+            <div class="header__top">
+                <a href="#" class="header__logo">
+                    <div class="logo__icon">
+                        <i class='bx bx-game'></i>
+                    </div>
+                    <span class="logo__text">RETRO<span>GAMES</span></span>
+                </a>
+                
+                <nav class="nav">
+                    <div class="nav__toggle" id="nav-toggle">
+                        <i class='bx bx-menu'></i>
+                    </div>
+                    
+                    <ul class="nav__list">
+                        <li class="nav__close" id="nav-close">
+                            <i class="bx bx-x"></i>
+                        </li>
+                        <li class="nav__item">
+                            <a href="#home" class="nav__link active-link">
+                                <i class='bx bx-home'></i>
+                                <span>Inicio</span>
+                            </a>
+                        </li>
+                        <li class="nav__item">
+                            <a href="#consolas" class="nav__link">
+                                <i class='bx bx-devices'></i>
+                                <span>Consolas</span>
+                            </a>
+                        </li>
+                        <li class="nav__item">
+                            <a href="#juegos" class="nav__link">
+                                <i class='bx bx-joystick'></i>
+                                <span>Juegos</span>
+                            </a>
+                        </li>
+                        <li class="nav__item">
+                            <a href="#coleccion" class="nav__link">
+                                <i class='bx bx-collection'></i>
+                                <span>Colección</span>
+                            </a>
+                        </li>
+                        <li class="nav__item">
+                            <a href="#comunidad" class="nav__link">
+                                <i class='bx bx-group'></i>
+                                <span>Comunidad</span>
+                            </a>
+                        </li>
+                        <li class="nav__item">
+                            <a href="#" class="nav__link btn-login">
+                                <i class='bx bx-user'></i>
+                                <span>Login</span>
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+
+            <!-- Redes sociales en sidebar -->
+            <div class="header__social">
+                <a href="#" class="social__link">
+                    <i class='bx bxl-twitch'></i>
+                </a>
+                <a href="#" class="social__link">
+                    <i class='bx bxl-discord-alt'></i>
+                </a>
+                <a href="#" class="social__link">
+                    <i class='bx bxl-youtube'></i>
+                </a>
+                <a href="#" class="social__link">
+                    <i class='bx bxl-twitter'></i>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="main">
+        <!-- Sección Hero con grid asimétrico -->
+        <section class="hero" id="home">
+            <div class="hero__container container">
+                <div class="hero__grid">
+                    <div class="hero__content">
+                        <div class="hero__badge">
+                            <span class="badge__pixel">🎮</span>
+                            <span>RETRO GAMING</span>
+                        </div>
+                        
+                        <h1 class="hero__title">
+                            <span class="title__glitch" data-text="REVIVE LA ERA">REVIVE LA ERA</span>
+                            <br>
+                            <span class="title__gradient">DORADA</span>
+                            <br>
+                            <span class="title__outline">DE LOS VIDEOJUEGOS</span>
+                        </h1>
+                        
+                        <p class="hero__description">
+                            Descubre, colecciona y juega los clásicos que definieron una generación. 
+                            Desde NES hasta PlayStation 1, tenemos todo lo que necesitas para tu viaje nostálgico.
+                        </p>
+                        
+                        <div class="hero__buttons">
+                            <a href="#" class="btn btn-primary">
+                                <i class='bx bx-play-circle'></i>
+                                <span>Ver Catálogo</span>
+                            </a>
+                            <a href="#" class="btn btn-secondary">
+                                <i class='bx bx-joystick'></i>
+                                <span>Demo Gratis</span>
+                            </a>
+                        </div>
+                        
+                        <div class="hero__stats">
+                            <div class="stat">
+                                <span class="stat__number">5000+</span>
+                                <span class="stat__label">Juegos</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat__number">50+</span>
+                                <span class="stat__label">Consolas</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat__number">10K+</span>
+                                <span class="stat__label">Usuarios</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="hero__image">
+                        <div class="pixel__container">
+                            <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" 
+                                 alt="Consolas retro" class="pixel__img">
+                            <div class="pixel__grid"></div>
+                            <div class="pixel__scanline"></div>
+                        </div>
+                        
+                        <div class="hero__cards">
+                            <div class="card card-1">
+                                <i class='bx bxs-joystick'></i>
+                                <h4>Nintendo NES</h4>
+                                <p>1985</p>
+                            </div>
+                            <div class="card card-2">
+                                <i class='bx bxs-game'></i>
+                                <h4>Sega Genesis</h4>
+                                <p>1988</p>
+                            </div>
+                            <div class="card card-3">
+                                <i class='bx bxs-cube'></i>
+                                <h4>PlayStation</h4>
+                                <p>1994</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Consolas con Cards -->
+        <section class="consolas section" id="consolas">
+            <div class="container">
+                <div class="section__header">
+                    <div class="section__badge">
+                        <i class='bx bx-devices'></i>
+                        <span>COLECCIÓN</span>
+                    </div>
+                    <h2 class="section__title">Consolas <span class="highlight">Legendarias</span></h2>
+                    <p class="section__subtitle">Las máquinas que cambiaron la historia del gaming</p>
+                </div>
+                
+                <div class="consolas__grid">
+                    <div class="console__card">
+                        <div class="console__header">
+                            <span class="console__year">1985</span>
+                            <div class="console__icon">
+                                <i class='bx bxs-joystick-alt'></i>
+                            </div>
+                        </div>
+                        <h3 class="console__title">Nintendo NES</h3>
+                        <p class="console__description">
+                            Revolucionó la industria con juegos como Super Mario Bros. y The Legend of Zelda.
+                        </p>
+                        <div class="console__specs">
+                            <span><i class='bx bx-chip'></i> 8-bit</span>
+                            <span><i class='bx bx-memory-card'></i> 2 KB RAM</span>
+                        </div>
+                        <a href="#" class="console__link">Ver juegos <i class='bx bx-right-arrow-alt'></i></a>
+                    </div>
+                    
+                    <div class="console__card">
+                        <div class="console__header">
+                            <span class="console__year">1988</span>
+                            <div class="console__icon">
+                                <i class='bx bxs-game'></i>
+                            </div>
+                        </div>
+                        <h3 class="console__title">Sega Genesis</h3>
+                        <p class="console__description">
+                            Compitió con Nintendo con la icónica campaña "Genesis does what Nintendon't".
+                        </p>
+                        <div class="console__specs">
+                            <span><i class='bx bx-chip'></i> 16-bit</span>
+                            <span><i class='bx bx-memory-card'></i> 64 KB RAM</span>
+                        </div>
+                        <a href="#" class="console__link">Ver juegos <i class='bx bx-right-arrow-alt'></i></a>
+                    </div>
+                    
+                    <div class="console__card">
+                        <div class="console__header">
+                            <span class="console__year">1994</span>
+                            <div class="console__icon">
+                                <i class='bx bxs-cube'></i>
+                            </div>
+                        </div>
+                        <h3 class="console__title">Sony PlayStation</h3>
+                        <p class="console__description">
+                            Introdujo los juegos en CD y 3D, cambiando para siempre el panorama del gaming.
+                        </p>
+                        <div class="console__specs">
+                            <span><i class='bx bx-chip'></i> 32-bit</span>
+                            <span><i class='bx bx-memory-card'></i> 2 MB RAM</span>
+                        </div>
+                        <a href="#" class="console__link">Ver juegos <i class='bx bx-right-arrow-alt'></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Juegos con Carrusel -->
+        <section class="juegos section" id="juegos">
+            <div class="container">
+                <div class="section__header">
+                    <div class="section__badge">
+                        <i class='bx bx-joystick'></i>
+                        <span>CLÁSICOS</span>
+                    </div>
+                    <h2 class="section__title">Juegos <span class="highlight">Inolvidables</span></h2>
+                    <p class="section__subtitle">Los títulos que marcaron nuestra infancia</p>
+                </div>
+                
+                <div class="juegos__carousel">
+                    <div class="carousel__track">
+                        <div class="game__card">
+                            <div class="game__cover">
+                                <img src="https://images.unsplash.com/photo-1633265486064-086b219458ec?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Super Mario">
+                                <div class="game__platform">NES</div>
+                            </div>
+                            <div class="game__info">
+                                <h3>Super Mario Bros.</h3>
+                                <div class="game__meta">
+                                    <span>1985</span>
+                                    <span>Plataformas</span>
+                                </div>
+                                <p>El fontanero más famoso del mundo en su aventura para rescatar a la princesa Peach.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="game__card">
+                            <div class="game__cover">
+                                <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Sonic">
+                                <div class="game__platform">Genesis</div>
+                            </div>
+                            <div class="game__info">
+                                <h3>Sonic the Hedgehog</h3>
+                                <div class="game__meta">
+                                    <span>1991</span>
+                                    <span>Plataformas</span>
+                                </div>
+                                <p>El erizo azul más rápido del mundo corre para detener al Dr. Robotnik.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="game__card">
+                            <div class="game__cover">
+                                <img src="https://images.unsplash.com/photo-1606144042614-b2417e99c4e3?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Final Fantasy">
+                                <div class="game__platform">PS1</div>
+                            </div>
+                            <div class="game__info">
+                                <h3>Final Fantasy VII</h3>
+                                <div class="game__meta">
+                                    <span>1997</span>
+                                    <span>RPG</span>
+                                </div>
+                                <p>Cloud Strife y sus aliados luchan contra la corporación Shinra en un épico RPG.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="game__card">
+                            <div class="game__cover">
+                                <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Zelda">
+                                <div class="game__platform">NES</div>
+                            </div>
+                            <div class="game__info">
+                                <h3>The Legend of Zelda</h3>
+                                <div class="game__meta">
+                                    <span>1986</span>
+                                    <span>Aventura</span>
+                                </div>
+                                <p>Link debe rescatar a la princesa Zelda y recuperar la Trifuerza de la sabiduría.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="carousel__nav">
+                        <button class="carousel__btn prev"><i class='bx bx-chevron-left'></i></button>
+                        <button class="carousel__btn next"><i class='bx bx-chevron-right'></i></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Newsletter -->
+        <section class="newsletter section" id="comunidad">
+            <div class="container">
+                <div class="newsletter__grid">
+                    <div class="newsletter__content">
+                        <div class="newsletter__badge">
+                            <i class='bx bx-news'></i>
+                            <span>COMUNIDAD</span>
+                        </div>
+                        <h2 class="newsletter__title">Únete a la <span class="highlight">Comunidad Retro</span></h2>
+                        <p class="newsletter__description">
+                            Recibe noticias mensuales sobre nuevos lanzamientos, eventos de intercambio, 
+                            tutoriales de mantenimiento de consolas y descuentos exclusivos para miembros.
+                        </p>
+                        
+                        <form class="newsletter__form">
+                            <div class="form__group">
+                                <input type="email" placeholder="Tu correo electrónico" class="form__input" required>
+                                <button type="submit" class="form__btn">
+                                    <i class='bx bx-send'></i>
+                                    Suscribirse
+                                </button>
+                            </div>
+                            <div class="form__terms">
+                                <input type="checkbox" id="terms" required>
+                                <label for="terms">Acepto recibir comunicaciones sobre eventos y ofertas</label>
+                            </div>
+                        </form>
+                        
+                        <div class="newsletter__stats">
+                            <div class="stat">
+                                <span class="stat__number">15,000+</span>
+                                <span class="stat__label">Miembros activos</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat__number">200+</span>
+                                <span class="stat__label">Eventos anuales</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="newsletter__image">
+                        <div class="terminal">
+                            <div class="terminal__header">
+                                <div class="terminal__dots">
+                                    <span class="dot red"></span>
+                                    <span class="dot yellow"></span>
+                                    <span class="dot green"></span>
+                                </div>
+                                <span class="terminal__title">RETRO_NEWS.exe</span>
+                            </div>
+                            <div class="terminal__body">
+                                <div class="terminal__line">
+                                    <span class="prompt">></span>
+                                    <span class="command">welcome_message</span>
+                                </div>
+                                <div class="terminal__line">
+                                    <span class="output">Bienvenido a RetroGames v3.1</span>
+                                </div>
+                                <div class="terminal__line">
+                                    <span class="output">Usuarios conectados: 15,247</span>
+                                </div>
+                                <div class="terminal__line">
+                                    <span class="output">Eventos próximos: 3</span>
+                                </div>
+                                <div class="terminal__line">
+                                    <span class="prompt">></span>
+                                    <span class="cursor">_</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__brand">
+                    <a href="#" class="footer__logo">
+                        <i class='bx bx-game'></i>
+                        <span>RETRO<span>GAMES</span></span>
+                    </a>
+                    <p class="footer__description">
+                        Preservando la historia del gaming, 
+                        un píxel a la vez.
+                    </p>
+                    <div class="footer__social">
+                        <a href="#" class="social__link"><i class='bx bxl-twitch'></i></a>
+                        <a href="#" class="social__link"><i class='bx bxl-discord-alt'></i></a>
+                        <a href="#" class="social__link"><i class='bx bxl-youtube'></i></a>
+                        <a href="#" class="social__link"><i class='bx bxl-twitter'></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer__links">
+                    <h3 class="footer__title">Explorar</h3>
+                    <ul>
+                        <li><a href="#home">Inicio</a></li>
+                        <li><a href="#consolas">Consolas</a></li>
+                        <li><a href="#juegos">Juegos</a></li>
+                        <li><a href="#coleccion">Colección</a></li>
+                        <li><a href="#comunidad">Comunidad</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer__links">
+                    <h3 class="footer__title">Recursos</h3>
+                    <ul>
+                        <li><a href="#">Foros</a></li>
+                        <li><a href="#">Wiki Retro</a></li>
+                        <li><a href="#">Tutoriales</a></li>
+                        <li><a href="#">Marketplace</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer__links">
+                    <h3 class="footer__title">Legal</h3>
+                    <ul>
+                        <li><a href="#">Términos</a></li>
+                        <li><a href="#">Privacidad</a></li>
+                        <li><a href="#">Cookies</a></li>
+                        <li><a href="#">DMCA</a></li>
+                        <li><a href="#">Contacto</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer__bottom">
+                <p class="footer__copy">
+                    &copy; 2024 RetroGames. Todos los derechos reservados. 
+                </p>
+                <div class="footer__badges">
+                    <span class="badge">🎮</span>
+                    <span class="badge">👾</span>
+                    <span class="badge">🕹️</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top -->
+    <a href="#" class="scrollup" id="scroll-up">
+        <i class='bx bx-up-arrow-alt'></i>
+    </a>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
